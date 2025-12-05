@@ -1,0 +1,24 @@
+﻿*.suo
+*.ide
+*.dll
+*.pdb
+*.user
+*.rsa
+**/.vs
+**/web.config
+**/launchSettings.json
+*.feature.cs
+**/obj
+
+migration.log
+.jenkins/**/*
+**/.lu-proxyrc
+
+/tools/
+
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+/front/.env
+/back/QA.Web/appsettings.json.override

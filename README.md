@@ -1,5 +1,5 @@
 # PaleNight-VS-Theme
-PaleNight Theme, a dark and elegant theme for Visual Studio 2019, based on PaleNight Theme for VS Code and the gjactat project.
+PaleNight Theme, a dark and elegant theme for Visual Studio 2026, based on PaleNight Theme for VS Code and the gjactat project.
 - https://marketplace.visualstudio.com/items?itemName=whizkydee.material-palenight-theme
 - https://marketplace.visualstudio.com/items?itemName=gjactat.palenightvs2017
 # ScreenShots
