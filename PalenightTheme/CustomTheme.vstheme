@@ -1991,7 +1991,7 @@
       </Color>
       <Color Name="interface name">
         <Background Type="CT_RAW" Source="FF292D3E" />
-        <Foreground Type="CT_RAW" Source="FFF4686E" />
+        <Foreground Type="CT_RAW" Source="FF97E712" />
       </Color>
       <Color Name="type parameter name">
         <Background Type="CT_RAW" Source="FF292D3E" />
