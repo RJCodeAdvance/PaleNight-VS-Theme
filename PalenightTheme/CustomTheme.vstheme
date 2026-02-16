@@ -2915,6 +2915,12 @@
       </Color>
     </Category>
     <Category Name="Environment" GUID="{624ed9c3-bdfd-41fa-96c3-7c824ea32e3d}">
+		<Color Name="InfoBackground">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+		</Color>
+		<Color Name="InfoText">
+			<Background Type="CT_RAW" Source="FFEEFFFF" />
+		</Color>
       <Color Name="ActiveBorder">
         <Background Type="CT_RAW" Source="FF393D51" />
       </Color>
@@ -2960,12 +2966,7 @@
       <Color Name="InactiveCaptionText">
         <Background Type="CT_RAW" Source="FF626579" />
       </Color>
-      <Color Name="InfoBackground">
-        <Background Type="CT_RAW" Source="FFFEFCC8" />
-      </Color>
-      <Color Name="InfoText">
-        <Background Type="CT_RAW" Source="FF1E1E1E" />
-      </Color>
+
       <Color Name="Menu">
         <Background Type="CT_RAW" Source="FF393D51" />
       </Color>
@@ -3191,6 +3192,9 @@
       <Color Name="CommandBarCheckBox">
         <Background Type="CT_RAW" Source="FF626579" />
       </Color>
+	  <Color Name="CommandBarMenuBackground">
+		<Background Type="CT_RAW" Source="FF393D51" />
+	  </Color>
       <Color Name="CommandBarMenuBackgroundGradientBegin">
         <Background Type="CT_RAW" Source="FF35384B" />
       </Color>
@@ -5376,6 +5380,12 @@
       </Color>
     </Category>
     <Category Name="GraphDocumentColors" GUID="{0cd5aa2b-ef23-4997-80b5-7d0e8fe5b312}">
+		<Color Name="DiagramPaperFill">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+		</Color>
+		<Color Name="DiagramPaperBorder">
+			<Background Type="CT_RAW" Source="FF393D51" />
+		</Color>
       <Color Name="NoShapeSelectionStartColor">
         <Background Type="CT_RAW" Source="FFF0F3FF" />
       </Color>
@@ -5408,12 +5418,6 @@
       </Color>
       <Color Name="LinkBrush">
         <Background Type="CT_RAW" Source="FFA0A0A0" />
-      </Color>
-      <Color Name="DiagramPaperFill">
-        <Background Type="CT_RAW" Source="FFFFFFFF" />
-      </Color>
-      <Color Name="DiagramPaperBorder">
-        <Background Type="CT_RAW" Source="FFFFFFFF" />
       </Color>
       <Color Name="LinkOutline">
         <Background Type="CT_RAW" Source="FFFFFFFF" />
@@ -5819,6 +5823,19 @@
       </Color>
     </Category>
     <Category Name="InfoBar" GUID="{832df9d1-d9a9-4eb7-ad13-ff5b421f7432}">
+		<Color Name="InfoBarBackground">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+			<Foreground Type="CT_RAW" Source="FF8892B2" />
+		</Color>
+		<Color Name="InfoBarBorder">
+			<Background Type="CT_RAW" Source="FF393D51" />
+		</Color>
+		<Color Name="CloseButton">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+		</Color>
+		<Color Name="CloseButtonGlyph">
+			<Background Type="CT_RAW" Source="FF8892B2" />
+		</Color>
       <Color Name="Hyperlink">
         <Foreground Type="CT_RAW" Source="FF0066CC" />
       </Color>
@@ -5828,16 +5845,8 @@
       <Color Name="HyperlinkMouseDown">
         <Foreground Type="CT_RAW" Source="FF0066CC" />
       </Color>
-      <Color Name="InfoBarBackground">
-        <Background Type="CT_RAW" Source="FFE0DEB0" />
-        <Foreground Type="CT_RAW" Source="FF1E1E1E" />
-      </Color>
-      <Color Name="CloseButton">
-        <Background Type="CT_RAW" Source="FFE0DEB0" />
-      </Color>
-      <Color Name="CloseButtonGlyph">
-        <Background Type="CT_RAW" Source="FF6A6A6A" />
-      </Color>
+
+
       <Color Name="CloseButtonBorder">
         <Background Type="CT_RAW" Source="FFE0DEB0" />
       </Color>
@@ -5859,9 +5868,7 @@
       <Color Name="CloseButtonDownBorder">
         <Background Type="CT_RAW" Source="FFE0DEB0" />
       </Color>
-      <Color Name="InfoBarBorder">
-        <Background Type="CT_RAW" Source="FF393D51" />
-      </Color>
+
       <Color Name="Button">
         <Background Type="CT_RAW" Source="FFECECF0" />
         <Foreground Type="CT_RAW" Source="FF1E1E1E" />
@@ -8892,12 +8899,15 @@
       </Color>
     </Category>
     <Category Name="VisualStudioInstaller" GUID="{53212856-7528-403d-84e6-76820f4cef73}">
-      <Color Name="Background">
-        <Background Type="CT_RAW" Source="FFFFFFFF" />
-      </Color>
-      <Color Name="Border">
-        <Background Type="CT_RAW" Source="FFC3C5D9" />
-      </Color>
+		<Color Name="Background">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+		</Color>
+		<Color Name="Border">
+			<Background Type="CT_RAW" Source="FF393D51" />
+		</Color>
+		<Color Name="BodyText">
+			<Background Type="CT_RAW" Source="FFEEFFFF" />
+		</Color>
       <Color Name="HeaderTextBrand">
         <Background Type="CT_RAW" Source="FF865FC5" />
       </Color>
@@ -8918,9 +8928,6 @@
       </Color>
       <Color Name="SupportText">
         <Background Type="CT_RAW" Source="FF292D3E" />
-      </Color>
-      <Color Name="BodyText">
-        <Background Type="CT_RAW" Source="FF1E1E1E" />
       </Color>
       <Color Name="Hyperlink">
         <Background Type="CT_RAW" Source="FF0E70C0" />
@@ -9235,30 +9242,30 @@
       </Color>
     </Category>
     <Category Name="WebClient Diagnostic Tools" GUID="{2aa714ae-53be-4393-84e0-dc95b57a1891}">
-      <Color Name="Plain Text">
-        <Background Type="CT_RAW" Source="FFFFFFFF" />
-        <Foreground Type="CT_RAW" Source="FF000000" />
-      </Color>
-      <Color Name="Console Input Text">
-        <Background Type="CT_RAW" Source="FFFFFFFF" />
-        <Foreground Type="CT_RAW" Source="FF0000FF" />
-      </Color>
-      <Color Name="Console Output Text">
-        <Background Type="CT_RAW" Source="FFFFFFFF" />
-        <Foreground Type="CT_RAW" Source="FF000000" />
-      </Color>
-      <Color Name="Console Info Text">
-        <Background Type="CT_RAW" Source="FFFFFFFF" />
-        <Foreground Type="CT_RAW" Source="FF006400" />
-      </Color>
-      <Color Name="Console Error Text">
-        <Background Type="CT_RAW" Source="FFFFFFFF" />
-        <Foreground Type="CT_RAW" Source="FFFF0000" />
-      </Color>
-      <Color Name="Console Warning Text">
-        <Background Type="CT_RAW" Source="FFFFFFFF" />
-        <Foreground Type="CT_RAW" Source="FF606060" />
-      </Color>
+		<Color Name="Plain Text">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+			<Foreground Type="CT_RAW" Source="FF8892B2" />
+		</Color>
+		<Color Name="Console Input Text">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+			<Foreground Type="CT_RAW" Source="FF82AAFF" />
+		</Color>
+		<Color Name="Console Output Text">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+			<Foreground Type="CT_RAW" Source="FF8892B2" />
+		</Color>
+		<Color Name="Console Info Text">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+			<Foreground Type="CT_RAW" Source="FFC3E88D" />
+		</Color>
+		<Color Name="Console Error Text">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+			<Foreground Type="CT_RAW" Source="FFFF5370" />
+		</Color>
+		<Color Name="Console Warning Text">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+			<Foreground Type="CT_RAW" Source="FFB4B6CA" />
+		</Color>
     </Category>
     <Category Name="CosmosClientTools.2.3.0000.1" GUID="{6f796f8a-b3b5-49eb-9b25-cb59bd413caf}">
       <Color Name="JobGraphBoder">
@@ -9825,6 +9832,47 @@
       <Color Name="SmokeFillInverse">
         <Background Type="CT_RAW" Source="B21E1E1E" />
       </Color>
+		<Color Name="SurfaceBackgroundFillDefault">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+		</Color>
+		<Color Name="SolidBackgroundFillColorBase">
+			<Background Type="CT_RAW" Source="FF292D3E" />
+		</Color>
+		<Color Name="SolidBackgroundFillColorSecondary">
+			<Background Type="CT_RAW" Source="FF262A36" />
+		</Color>
+		<Color Name="SolidBackgroundFillColorTertiary">
+			<Background Type="CT_RAW" Source="FF313545" />
+		</Color>
+		<Color Name="SolidBackgroundFillColorQuaternary">
+			<Background Type="CT_RAW" Source="FF393D51" />
+		</Color>
+
+		<Color Name="ControlFillColorDefault">
+			<Background Type="CT_RAW" Source="FF313545" />
+		</Color>
+		<Color Name="ControlFillColorSecondary">
+			<Background Type="CT_RAW" Source="FF2A2E3C" />
+		</Color>
+		<Color Name="ControlFillColorTertiary">
+			<Background Type="CT_RAW" Source="FF242836" />
+		</Color>
+		<Color Name="ControlFillColorQuaternary">
+			<Background Type="CT_RAW" Source="FF1E2230" />
+		</Color>
+		<Color Name="ControlFillColorDisabled">
+			<Background Type="CT_RAW" Source="992A2E3C" />
+		</Color>
+
+		<Color Name="ControlStrokeColorDefault">
+			<Background Type="CT_RAW" Source="FF3B4055" />
+		</Color>
+		<Color Name="ControlStrokeColorSecondary">
+			<Background Type="CT_RAW" Source="FF2D3140" />
+		</Color>
+		<Color Name="ControlStrokeColorOnAccent">
+			<Background Type="CT_RAW" Source="FF4F83FF" />
+		</Color>
       <Color Name="SolidBackgroundFillBase">
         <Background Type="CT_RAW" Source="FF292D3E" />
       </Color>
@@ -9927,6 +9975,7 @@
       <Color Name="TextOnAccentFillSelectedText">
         <Background Type="CT_RAW" Source="FFFFFFFF" />
       </Color>
+			
     </Category>
     <Category Name="CommonDocumentCard" GUID="{2e129498-0d2d-43ca-94d6-c652c0132543}">
       <Color Name="CardHeaderText">
@@ -10608,5 +10657,6 @@
         <Background Type="CT_RAW" Source="FF676E95" />
       </Color>
     </Category>
+	  
   </Theme>
 </Themes>
